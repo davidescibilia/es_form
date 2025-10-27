@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Dati Personali</title>
+</head>
+<body>
+    <h2>inserisci i dati peronali</h2>
+        <form>
+            <label for="nome">nome</label>
+            <input type="text" id="nome">
+
+            <label for="cognome">cognome</label>
+            <textarea id="cognome"></textarea>
+
+            <label for="data di nascita"> data di nascita</label>
+            <input type="text" id="data di nascita">
+
+            <label for=" email">  Email</label>
+            <input type="text" id=" email">
+
+            <label for="città">città</label>
+            <input type="text" id="città">
+
+            <label for="via dell'abitazione">via dell'abitazione</label>
+            <input type="text" id="via dell'abitazione">
+
+            <a href="https://www.google.com/maps/place/MIMOSA+bar-+pasticceria-+gelateria/@38.2043212,15.2857048,14z/data=!4m6!3m5!1s0x131436c9992d5cd5:0x93cf5221bbbfe66d!8m2!3d38.2028198!4d15.3202381!16s%2Fg%2F11c3nxgvc5?entry=ttu&g_ep=EgoyMDI1MTAyMi4wIKXMDSoASAFQAw%3D%3D">indicazione</a>
+
+
+
+            <input type="submit" value="click to sumbit">
+            <label for="newsletter"> Get Newsletter?</label>
+            <input type="checkbox" id="newsletter">
+        </form>
+    </div>
+   
+</body>
+</html>
